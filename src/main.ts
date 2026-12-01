@@ -7,6 +7,7 @@ import {
   CategoryScale,
   Chart,
   Filler,
+  Legend,
   LinearScale,
   LineElement,
   PointElement,
@@ -25,6 +26,7 @@ Chart.register(
   BarElement,
   CategoryScale,
   Filler,
+  Legend,
   LinearScale,
   LineElement,
   PointElement,
@@ -35,6 +37,7 @@ Chart.defaults.borderColor = INK_SOFT + "40";
 Chart.defaults.font.family = FONT;
 Chart.defaults.font.size = 15;
 Chart.defaults.maintainAspectRatio = false;
+Chart.defaults.plugins.legend.display = false;
 
 const router = createRouter({
   history: createWebHashHistory(),

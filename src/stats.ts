@@ -67,6 +67,16 @@ export function vsPar(round: Round, row: PlayerRow): number {
   );
 }
 
+export function cumulativeVsPar(
+  round: Round,
+  row: PlayerRow,
+): (number | null)[] {
+  let sum = 0;
+  return row.scores.map((s, i) =>
+    s === null ? null : (sum += s - round.par[i]!),
+  );
+}
+
 export function nines(round: Round): { label: string; holes: number[] }[] {
   const holes = round.par
     .map((_, i) => i)

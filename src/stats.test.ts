@@ -1,9 +1,11 @@
 import { expect, test } from "vitest";
-import { rounds } from "./data";
+import { colors, rounds } from "./data";
 import {
   bucket,
   courseStats,
+  cumulativeVsPar,
   nines,
+  person,
   playerStats,
   strokes,
   vsPar,
@@ -66,4 +68,20 @@ test("nines split played holes and subtotals add up to total", () => {
         p.total,
       );
   }
+});
+
+test("cumulative vs-par skips unplayed holes and ends at vs-par", () => {
+  const r = byId("2026-10-22_escape-from-planet-xylodon");
+  for (const p of r.players) {
+    const c = cumulativeVsPar(r, p);
+    expect(c.slice(0, 9).every((v) => v === null)).toBe(true);
+    expect(c[17]).toBe(vsPar(r, p));
+  }
+});
+
+test("every player has a color", () => {
+  const missing = rounds
+    .flatMap((r) => r.players.map((p) => person(p.handle)))
+    .filter((n) => !colors[n]);
+  expect([...new Set(missing)]).toEqual([]);
 });

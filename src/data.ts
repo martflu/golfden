@@ -1,4 +1,5 @@
 import playersJson from "../players.json";
+import colorsJson from "../colors.json";
 
 export interface PlayerRow {
   handle: string;
@@ -26,6 +27,7 @@ export interface Round extends RoundFile {
 }
 
 export const players: Record<string, string | null> = playersJson;
+export const colors: Record<string, string> = colorsJson;
 
 export function toRounds(files: Record<string, RoundFile>): Round[] {
   return Object.entries(files)
