@@ -1,0 +1,19 @@
+{
+  "image": "score/2026-10-22_escape-from-planet-xylodon.jpg",
+  "date": "2026-10-22",
+  "date_source": "user",
+  "course": "Escape From Planet Xylodon",
+  "mode": "Back 9",
+  "room": "GOLFDEN",
+  "version": "6.8 (58568)",
+  "modifiers": [],
+  "details": ["Back 9", "Standard", "Honors"],
+  "par": [3,3,3,4,3,3,4,4,4,3,3,3,4,4,3,4,3,4],
+  "players": [
+    {"handle": "therealyolo96", "scores": [null,null,null,null,null,null,null,null,null,5,5,3,3,5,2,3,2,7], "total": 35},
+    {"handle": "WALTER□HUBER□VR", "scores": [null,null,null,null,null,null,null,null,null,2,3,3,2,2,4,3,3,5], "total": 27},
+    {"handle": "QuelTos", "scores": [null,null,null,null,null,null,null,null,null,3,2,3,4,7,3,5,4,5], "total": 36},
+    {"handle": "6u3n7h3r", "scores": [null,null,null,null,null,null,null,null,null,4,5,2,4,8,5,3,5,6], "total": 42},
+    {"handle": "10100101", "scores": [null,null,null,null,null,null,null,null,null,3,3,2,3,2,3,3,3,5], "total": 27}
+  ]
+}

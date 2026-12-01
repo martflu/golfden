@@ -1,0 +1,20 @@
+{
+  "image": "score/2026-10-15_temple-at-zerzura.png",
+  "date": "2026-10-15",
+  "date_source": "user",
+  "course": "Temple at Zerzura",
+  "mode": "Full 18",
+  "room": "GOLFDEN",
+  "version": null,
+  "modifiers": null,
+  "details": null,
+  "par": [3,4,3,4,3,5,4,3,3,3,3,3,4,4,3,3,3,5],
+  "players": [
+    {"handle": "therealyolo96", "scores": [4,7,3,4,2,3,4,4,4,3,5,4,5,5,3,4,4,5], "total": 73},
+    {"handle": "10100101", "scores": [3,3,2,2,1,4,2,3,2,1,2,3,4,3,2,2,4,4], "total": 47},
+    {"handle": "WALTER□HUBER□VR", "scores": [4,3,3,2,2,4,3,3,3,3,3,4,3,3,3,3,3,2], "total": 54},
+    {"handle": "Sted", "scores": [4,3,3,6,4,5,4,2,6,3,4,2,5,3,4,4,3,5], "total": 70},
+    {"handle": "6u3n7h3r", "scores": [4,2,2,3,5,6,3,1,5,1,2,1,4,2,5,7,4,4], "total": 61},
+    {"handle": "QuelTos", "scores": [3,4,3,3,3,4,3,3,4,3,3,3,3,4,3,3,3,6], "total": 61}
+  ]
+}

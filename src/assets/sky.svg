@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0750c8"/>
+      <stop offset="0.45" stop-color="#1f86e6"/>
+      <stop offset="0.8" stop-color="#6cc0f4"/>
+      <stop offset="1" stop-color="#b9e4fb"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="1" cy="0.12" r="0.6">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.75"/>
+      <stop offset="0.35" stop-color="#bfe6ff" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#bfe6ff" stop-opacity="0"/>
+    </radialGradient>
+    <g id="cloud">
+      <polygon points="0,60 40,38 90,30 130,10 175,22 210,8 260,26 300,30 340,48 360,60" fill="#fdfeff"/>
+      <polygon points="90,30 130,10 150,40 110,48" fill="#e6f0fc"/>
+      <polygon points="210,8 260,26 230,44 190,36" fill="#e6f0fc"/>
+      <polygon points="0,60 40,38 70,52" fill="#dbe8f8"/>
+      <polygon points="300,30 340,48 360,60 310,52" fill="#d3e3f7"/>
+      <polygon points="0,60 360,60 330,72 40,72" fill="#a9c3e6"/>
+      <polygon points="70,52 150,40 230,44 310,52 360,60 0,60" fill="#c4d8f2"/>
+    </g>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#sky)"/>
+  <rect width="1600" height="1000" fill="url(#sun)"/>
+  <use href="#cloud" transform="translate(-60 120) scale(1.4 1.1)"/>
+  <use href="#cloud" transform="translate(1080 470) scale(1.6 1)"/>
+  <use href="#cloud" transform="translate(900 600) scale(1.9 1.1)"/>
+  <use href="#cloud" transform="translate(1380 640) scale(0.9 0.7)"/>
+  <use href="#cloud" transform="translate(520 330) scale(0.35 0.25)" opacity="0.85"/>
+  <use href="#cloud" transform="translate(620 360) scale(0.25 0.2)" opacity="0.8"/>
+  <use href="#cloud" transform="translate(760 680) scale(1 0.6)" opacity="0.9"/>
+  <use href="#cloud" transform="translate(140 820) scale(1.3 0.8)" opacity="0.9"/>
+</svg>

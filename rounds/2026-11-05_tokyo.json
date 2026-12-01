@@ -1,0 +1,19 @@
+{
+  "image": "score/2026-11-05_tokyo.jpg",
+  "date": "2026-11-05T21:32:27",
+  "date_source": "screen",
+  "course": "Tokyo",
+  "mode": "Full 18",
+  "room": "GOLFDEN",
+  "version": "6.8 (59349)",
+  "modifiers": [],
+  "details": ["Full 18", "Standard", "Honors"],
+  "par": [3,4,3,3,3,3,4,3,3,3,3,3,3,2,3,3,3,3],
+  "players": [
+    {"handle": "therealyolo96", "scores": [3,7,2,3,3,4,3,3,3,3,2,2,2,2,3,4,6,1], "total": 56},
+    {"handle": "10100101", "scores": [3,4,3,3,2,4,3,3,3,2,4,3,3,1,2,2,2,3], "total": 50},
+    {"handle": "ElimGarak", "scores": [7,8,6,5,7,3,2,3,3,6,2,3,2,3,3,4,4,6], "total": 77},
+    {"handle": "WALTER□HUBER□VR", "scores": [2,3,3,3,3,3,2,3,4,2,2,4,3,1,2,4,3,3], "total": 50},
+    {"handle": "QuelTos", "scores": [3,4,3,4,4,3,2,2,2,1,2,3,3,3,3,3,2,1], "total": 48}
+  ]
+}
