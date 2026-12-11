@@ -31,8 +31,12 @@ test("handles merge by real name, case-distinct handles stay apart", () => {
   const stats = playerStats(rounds);
   const daniel = stats.find((p) => p.name === "Daniel")!;
   expect(daniel.handles).toEqual(["QuelTos"]);
-  expect(daniel.rounds).toBe(7);
-  expect(stats.find((p) => p.name === "QUELTOS")!.rounds).toBe(1);
+  const played = (h: string) =>
+    rounds.filter((r) => r.players.some((p) => p.handle === h)).length;
+  expect(daniel.rounds).toBe(played("QuelTos"));
+  expect(stats.find((p) => p.name === "QUELTOS")!.rounds).toBe(
+    played("QUELTOS"),
+  );
   expect(stats.reduce((s, p) => s + p.rounds, 0)).toBe(
     rounds.reduce((s, r) => s + r.players.length, 0),
   );
