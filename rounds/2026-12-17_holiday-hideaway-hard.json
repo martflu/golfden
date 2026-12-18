@@ -1,0 +1,19 @@
+{
+  "image": "score/2026-12-17_holiday-hideaway-hard.png",
+  "date": "2026-12-17T21:56:33",
+  "date_source": "screen",
+  "course": "Holiday Hideaway - Hard",
+  "mode": "Full 18",
+  "room": "GOLFDEN",
+  "version": "6.9 (61054)",
+  "modifiers": [],
+  "details": ["Full 18", "Standard", "Honors"],
+  "par": [4,3,3,3,3,3,3,3,3,3,4,3,3,2,4,3,3,2],
+  "players": [
+    {"handle": "10100101", "scores": [3,3,3,7,3,5,4,1,4,5,4,2,3,5,4,3,3,3], "total": 65},
+    {"handle": "ElimGarak", "scores": [4,3,5,6,3,5,5,7,4,5,4,3,3,3,3,4,5,5], "total": 77},
+    {"handle": "QuelTos", "scores": [4,3,3,3,3,2,4,4,4,4,5,2,2,3,4,3,2,6], "total": 61},
+    {"handle": "WALTER□HUBER□VR", "scores": [4,3,5,4,3,5,4,3,4,6,6,2,2,3,4,3,4,3], "total": 68},
+    {"handle": "skriptoslav", "scores": [5,5,4,7,3,7,5,7,5,7,5,4,4,5,8,4,7,5], "total": 97}
+  ]
+}
